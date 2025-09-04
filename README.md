@@ -3,7 +3,7 @@
 <img src="earlpeak.jpg" width=500 />
 
 ## A bit about me:
-* Senior at UW studying Atmospheric Sciences with a minor in Applied Math
+* First-year PhD at Boston University Computing and Data Sciences
 * NOAA 2023 Ernest F. Hollings Scholar
 * From Washington State
 
