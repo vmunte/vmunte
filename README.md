@@ -3,7 +3,7 @@
 <img src="earlpeak.jpg" width=500 />
 
 ## A bit about me:
-* First-year PhD at Boston University Computing and Data Sciences
+* PhD Student at Boston University Computing and Data Sciences
 * NOAA 2023 Ernest F. Hollings Scholar
 * From Washington State
 
